@@ -1,3 +1,45 @@
 # Sustainable Tourism Modeling · 2025 MCM
 
-Engineering portfolio entry.
+[简体中文](README_CN.md)
+
+## Project Overview
+
+Team modeling paper on sustainable tourism policy for Juneau.
+
+## System Architecture
+
+```mermaid
+flowchart LR
+    A["Juneau data"]
+    B["Economic environmental social criteria"]
+    C["Scenario and policy modeling"]
+    D["Team submission"]
+    A --> B --> C --> D
+```
+
+
+## Algorithms and Implementation
+
+The paper describes an economic–environmental–social index and a workflow using PVAR, AHP, DBSCAN, Bayesian networks and evolutionary search.
+
+## Experimental or Simulation Results
+
+The submission and figures document model projections and scenario comparisons. A standalone computational implementation was not located in the reviewed project folder.
+
+
+
+## Repository Structure
+
+This entry contains the English and Chinese technical summaries. The corresponding local evidence package holds the supporting files and replay artifacts where available.
+
+## Installation and Usage
+
+Read the paper and its input workbook as a case study. Reproduction would require the original computation workflow and underlying source citations.
+
+## References and Attribution
+
+2025 MCM Problem B team submission, Juneau data workbook and supporting figures.
+
+Joint submission and third-party data/images require team approval and source attribution. Award and individual algorithm ownership are unverified.
+
+Redistribution of source artifacts is subject to their respective owners' permission.
